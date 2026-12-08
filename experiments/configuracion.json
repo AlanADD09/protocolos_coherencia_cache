@@ -1,0 +1,13 @@
+{
+  "semillas": [11, 22, 33, 44, 55],
+  "accesos": 100000,
+  "procesadores_base": 4,
+  "cache_bytes": 8192,
+  "bloque_bytes": 32,
+  "escrituras": 0.30,
+  "compartidos_base": 0.20,
+  "compartidos": [0.05, 0.20, 0.50, 0.80],
+  "separaciones": [4, 16, 32, 64],
+  "procesadores": [2, 4, 8, 16],
+  "escrituras_por_procesador": 1000
+}

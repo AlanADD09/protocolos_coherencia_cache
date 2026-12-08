@@ -1,0 +1,8 @@
+# T4: dos bloques compiten por el mismo índice
+P0 W 0x0040 5
+P1 R 0x0040
+P0 R 0x0440
+P2 R 0x0040
+P0 W 0x0440 9
+P0 R 0x0040
+P1 R 0x0440

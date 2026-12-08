@@ -1,0 +1,9 @@
+# T1: tres procesadores, una dirección compartida
+P0 R 0x0040
+P1 R 0x0040
+P0 W 0x0040 10
+P2 R 0x0040
+P1 W 0x0040 20
+P1 R 0x0040
+P2 W 0x0040 30
+P0 R 0x0040

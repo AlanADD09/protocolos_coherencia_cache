@@ -1,0 +1,5 @@
+# T2: un procesador, un dato privado
+P0 R 0x0080
+P0 W 0x0080 5
+P0 R 0x0080
+P0 W 0x0080 6

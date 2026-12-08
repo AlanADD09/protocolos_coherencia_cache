@@ -1,0 +1,2809 @@
+{
+  "python": "3.14.4",
+  "configuracion": {
+    "semillas": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "accesos": 100000,
+    "procesadores_base": 4,
+    "cache_bytes": 8192,
+    "bloque_bytes": 32,
+    "escrituras": 0.3,
+    "compartidos_base": 0.2,
+    "compartidos": [
+      0.05,
+      0.2,
+      0.5,
+      0.8
+    ],
+    "separaciones": [
+      4,
+      16,
+      32,
+      64
+    ],
+    "procesadores": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "escrituras_por_procesador": 1000
+  },
+  "fuentes_sha256": {
+    "src/coherencia_cache/__init__.py": "126d578ee44ec1a00ccb57cd7d903f39e47f6d954bf6ae84bec7a72ad760d632",
+    "src/coherencia_cache/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/coherencia_cache/bus.py": "6ac9dec18aa7b1a98a37852950b5dfab0516c58d75ca1cab24829acec2569e2b",
+    "src/coherencia_cache/cache.py": "eedb5273f471c0cfa6376901a059367709035a4860a6b852ffcd148bf1fc2e07",
+    "src/coherencia_cache/cli.py": "81b24874b9a5b7defae13b83f19f4a9d28b08082a6aa5bc59a5a58a07efa9b8c",
+    "src/coherencia_cache/generator.py": "a5e4e2f8fb560b9ea321c3035328a1bf0d29ec7b731e18179a006d78e8bec85c",
+    "src/coherencia_cache/memory.py": "d615b63439eb663784f9d6147bf0ffcf99051db8966f44ede4079ed2e2e8406c",
+    "src/coherencia_cache/metrics.py": "267d92378a63f111f0d86a386742b75d72972896a020fda533d70aa322f873ab",
+    "src/coherencia_cache/protocols.py": "6c4f4b82473369b6ff7e03f568723cfac69c677a883c158eb6502c7a58d3c8c0",
+    "src/coherencia_cache/simulator.py": "c2efcfa8b3871a3ee5b0607fb118ab6d52984abaa85c4e8fc6c413c26a2a685c",
+    "src/coherencia_cache/trace.py": "4ceb6b45a03ccaa4713640527fd74ea5f2b633f77bd7dfd2ebd64c553f3e4ff8",
+    "src/coherencia_cache/verifier.py": "1c07fb51acd27636df582fbe46bd20787852b211ec5affae28a97ff99532cd68",
+    "experiments/__init__.py": "d63288623eec04e1ce96fefc72d1824af43b2ec05abfe6edecdfce4295a7a4d2",
+    "experiments/plot.py": "9268347254f14a43a55c5fc234c82452e15635fc8eda649c8d5f0098e605a6cf",
+    "experiments/run.py": "c5f2c26a5cbe034067a8de4ddda4ca14e730680e627659ec39a3fbd899053069"
+  },
+  "trazas": {
+    "E1_0.05_11": {
+      "experiment": "E1",
+      "level": 0.05,
+      "seed": 11,
+      "processors": 4,
+      "shared": 0.05,
+      "sha256": "bcefd9386e32713866d08047c695cbc86e7427ab50162e261b3d80ad1f0e2c91",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            23976,
+            24437,
+            24479,
+            24583
+          ],
+          "fallos": [
+            629,
+            636,
+            626,
+            634
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            23976,
+            24437,
+            24479,
+            24583
+          ],
+          "fallos": [
+            629,
+            636,
+            626,
+            634
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            23976,
+            24437,
+            24479,
+            24583
+          ],
+          "fallos": [
+            629,
+            636,
+            626,
+            634
+          ]
+        }
+      }
+    },
+    "E1_0.05_22": {
+      "experiment": "E1",
+      "level": 0.05,
+      "seed": 22,
+      "processors": 4,
+      "shared": 0.05,
+      "sha256": "6c430f8ba11fa3d3d0174338011b875758c0fe32d8f9851c669327f170f63e5b",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            24474,
+            24319,
+            24425,
+            24343
+          ],
+          "fallos": [
+            610,
+            620,
+            606,
+            603
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            24474,
+            24319,
+            24425,
+            24343
+          ],
+          "fallos": [
+            610,
+            620,
+            606,
+            603
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            24474,
+            24319,
+            24425,
+            24343
+          ],
+          "fallos": [
+            610,
+            620,
+            606,
+            603
+          ]
+        }
+      }
+    },
+    "E1_0.05_33": {
+      "experiment": "E1",
+      "level": 0.05,
+      "seed": 33,
+      "processors": 4,
+      "shared": 0.05,
+      "sha256": "e32979feaf5b564cf1fdeb7ed390866e9255ab9c8657eefc478f4a7449de5b57",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            24273,
+            24677,
+            24389,
+            24188
+          ],
+          "fallos": [
+            635,
+            628,
+            615,
+            595
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            24273,
+            24677,
+            24389,
+            24188
+          ],
+          "fallos": [
+            635,
+            628,
+            615,
+            595
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            24273,
+            24677,
+            24389,
+            24188
+          ],
+          "fallos": [
+            635,
+            628,
+            615,
+            595
+          ]
+        }
+      }
+    },
+    "E1_0.05_44": {
+      "experiment": "E1",
+      "level": 0.05,
+      "seed": 44,
+      "processors": 4,
+      "shared": 0.05,
+      "sha256": "abad9867181b97da4d97b5393a49025072e20e17020a6e8cfe25b7e2fce19b4e",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            24345,
+            24494,
+            24499,
+            24208
+          ],
+          "fallos": [
+            624,
+            610,
+            608,
+            612
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            24345,
+            24494,
+            24499,
+            24208
+          ],
+          "fallos": [
+            624,
+            610,
+            608,
+            612
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            24345,
+            24494,
+            24499,
+            24208
+          ],
+          "fallos": [
+            624,
+            610,
+            608,
+            612
+          ]
+        }
+      }
+    },
+    "E1_0.05_55": {
+      "experiment": "E1",
+      "level": 0.05,
+      "seed": 55,
+      "processors": 4,
+      "shared": 0.05,
+      "sha256": "5e36e6cdc81af6242bf836d5ba8752dcfced1cfd8cf0fad1f6cba90fb661bf2c",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            24090,
+            24591,
+            24496,
+            24344
+          ],
+          "fallos": [
+            590,
+            631,
+            607,
+            651
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            24090,
+            24591,
+            24496,
+            24344
+          ],
+          "fallos": [
+            590,
+            631,
+            607,
+            651
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            24090,
+            24591,
+            24496,
+            24344
+          ],
+          "fallos": [
+            590,
+            631,
+            607,
+            651
+          ]
+        }
+      }
+    },
+    "E1_0.2_11": {
+      "experiment": "E1",
+      "level": 0.2,
+      "seed": 11,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "bf183e5f19c0412bcddc8aa7540a955d8c185ca0fd04e68607859eb8524f33b6",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        }
+      }
+    },
+    "E1_0.2_22": {
+      "experiment": "E1",
+      "level": 0.2,
+      "seed": 22,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "0cd845b2f0b7bf8702372a551ca8191f2e4bad7a8afa94e85e91817f1aa7d03a",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        }
+      }
+    },
+    "E1_0.2_33": {
+      "experiment": "E1",
+      "level": 0.2,
+      "seed": 33,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "0969ae9b961b9181223f8f128e2f58061fcba83a1834c4352316766c2b451842",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        }
+      }
+    },
+    "E1_0.2_44": {
+      "experiment": "E1",
+      "level": 0.2,
+      "seed": 44,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "2b4d24d234d178814f64e1a0ded513a7c7eaef37f83b5fd898f3dc703b964c70",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        }
+      }
+    },
+    "E1_0.2_55": {
+      "experiment": "E1",
+      "level": 0.2,
+      "seed": 55,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "f063e5f1d75cbeab524ac505dee126e8b9f910456c68ee2bd8e6aa8460982835",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        }
+      }
+    },
+    "E1_0.5_11": {
+      "experiment": "E1",
+      "level": 0.5,
+      "seed": 11,
+      "processors": 4,
+      "shared": 0.5,
+      "sha256": "3fc38c44a585cee389d27977cf93ac843ecee539844adb0611365ec262ad646d",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            18687,
+            19154,
+            19112,
+            19286
+          ],
+          "fallos": [
+            5918,
+            5919,
+            5993,
+            5931
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            18687,
+            19154,
+            19112,
+            19286
+          ],
+          "fallos": [
+            5918,
+            5919,
+            5993,
+            5931
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            18687,
+            19154,
+            19112,
+            19286
+          ],
+          "fallos": [
+            5918,
+            5919,
+            5993,
+            5931
+          ]
+        }
+      }
+    },
+    "E1_0.5_22": {
+      "experiment": "E1",
+      "level": 0.5,
+      "seed": 22,
+      "processors": 4,
+      "shared": 0.5,
+      "sha256": "e704e39337df957459118a9d324545f61a4edaf5ba0359300a0614d3f8e20777",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            19310,
+            19000,
+            19200,
+            19071
+          ],
+          "fallos": [
+            5774,
+            5939,
+            5831,
+            5875
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            19310,
+            19000,
+            19200,
+            19071
+          ],
+          "fallos": [
+            5774,
+            5939,
+            5831,
+            5875
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            19310,
+            19000,
+            19200,
+            19071
+          ],
+          "fallos": [
+            5774,
+            5939,
+            5831,
+            5875
+          ]
+        }
+      }
+    },
+    "E1_0.5_33": {
+      "experiment": "E1",
+      "level": 0.5,
+      "seed": 33,
+      "processors": 4,
+      "shared": 0.5,
+      "sha256": "ba2e9660c6d8c59fc867d0612c26dd7fe2bb431639f53e6c78903d6b95d38c12",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            18978,
+            19376,
+            19029,
+            18857
+          ],
+          "fallos": [
+            5930,
+            5929,
+            5975,
+            5926
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            18978,
+            19376,
+            19029,
+            18857
+          ],
+          "fallos": [
+            5930,
+            5929,
+            5975,
+            5926
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            18978,
+            19376,
+            19029,
+            18857
+          ],
+          "fallos": [
+            5930,
+            5929,
+            5975,
+            5926
+          ]
+        }
+      }
+    },
+    "E1_0.5_44": {
+      "experiment": "E1",
+      "level": 0.5,
+      "seed": 44,
+      "processors": 4,
+      "shared": 0.5,
+      "sha256": "bc62f857dc954105cc02d2e355d24fe645af2d65017e409d7e6e2bb4e60c8522",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            19026,
+            19137,
+            19203,
+            18803
+          ],
+          "fallos": [
+            5943,
+            5967,
+            5904,
+            6017
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            19026,
+            19137,
+            19203,
+            18803
+          ],
+          "fallos": [
+            5943,
+            5967,
+            5904,
+            6017
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            19026,
+            19137,
+            19203,
+            18803
+          ],
+          "fallos": [
+            5943,
+            5967,
+            5904,
+            6017
+          ]
+        }
+      }
+    },
+    "E1_0.5_55": {
+      "experiment": "E1",
+      "level": 0.5,
+      "seed": 55,
+      "processors": 4,
+      "shared": 0.5,
+      "sha256": "364e221fd5dc54a9e86c5a2f8909bf7f1efc363a6588f7f67ffaa7936554117e",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            18764,
+            19276,
+            19159,
+            19079
+          ],
+          "fallos": [
+            5916,
+            5946,
+            5944,
+            5916
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            18764,
+            19276,
+            19159,
+            19079
+          ],
+          "fallos": [
+            5916,
+            5946,
+            5944,
+            5916
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            18764,
+            19276,
+            19159,
+            19079
+          ],
+          "fallos": [
+            5916,
+            5946,
+            5944,
+            5916
+          ]
+        }
+      }
+    },
+    "E1_0.8_11": {
+      "experiment": "E1",
+      "level": 0.8,
+      "seed": 11,
+      "processors": 4,
+      "shared": 0.8,
+      "sha256": "018de450da7518b5a9ed998292f5f4f36757a9dda1a58ad7d6eb268134bf5d38",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            15199,
+            15585,
+            15525,
+            15710
+          ],
+          "fallos": [
+            9406,
+            9488,
+            9580,
+            9507
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            15199,
+            15585,
+            15525,
+            15710
+          ],
+          "fallos": [
+            9406,
+            9488,
+            9580,
+            9507
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            15199,
+            15585,
+            15525,
+            15710
+          ],
+          "fallos": [
+            9406,
+            9488,
+            9580,
+            9507
+          ]
+        }
+      }
+    },
+    "E1_0.8_22": {
+      "experiment": "E1",
+      "level": 0.8,
+      "seed": 22,
+      "processors": 4,
+      "shared": 0.8,
+      "sha256": "5535cd29a7dab4b9703a170fd52616ac10371536a30b27c2c5efeda1f7daff4a",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            15636,
+            15482,
+            15575,
+            15531
+          ],
+          "fallos": [
+            9448,
+            9457,
+            9456,
+            9415
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            15636,
+            15482,
+            15575,
+            15531
+          ],
+          "fallos": [
+            9448,
+            9457,
+            9456,
+            9415
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            15636,
+            15482,
+            15575,
+            15531
+          ],
+          "fallos": [
+            9448,
+            9457,
+            9456,
+            9415
+          ]
+        }
+      }
+    },
+    "E1_0.8_33": {
+      "experiment": "E1",
+      "level": 0.8,
+      "seed": 33,
+      "processors": 4,
+      "shared": 0.8,
+      "sha256": "adf8d65d643aec3f3311b8fdb37791fa36b534dbfdfe5a562c04f2bb2094755f",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            15540,
+            15868,
+            15503,
+            15339
+          ],
+          "fallos": [
+            9368,
+            9437,
+            9501,
+            9444
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            15540,
+            15868,
+            15503,
+            15339
+          ],
+          "fallos": [
+            9368,
+            9437,
+            9501,
+            9444
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            15540,
+            15868,
+            15503,
+            15339
+          ],
+          "fallos": [
+            9368,
+            9437,
+            9501,
+            9444
+          ]
+        }
+      }
+    },
+    "E1_0.8_44": {
+      "experiment": "E1",
+      "level": 0.8,
+      "seed": 44,
+      "processors": 4,
+      "shared": 0.8,
+      "sha256": "03029b6e4020763df800cd2f8889f0a3a9e848b87da8d9c8f75ebd6870577aea",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            15540,
+            15612,
+            15696,
+            15332
+          ],
+          "fallos": [
+            9429,
+            9492,
+            9411,
+            9488
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            15540,
+            15612,
+            15696,
+            15332
+          ],
+          "fallos": [
+            9429,
+            9492,
+            9411,
+            9488
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            15540,
+            15612,
+            15696,
+            15332
+          ],
+          "fallos": [
+            9429,
+            9492,
+            9411,
+            9488
+          ]
+        }
+      }
+    },
+    "E1_0.8_55": {
+      "experiment": "E1",
+      "level": 0.8,
+      "seed": 55,
+      "processors": 4,
+      "shared": 0.8,
+      "sha256": "b8c0f4adc8a716c004e99b9ea3c6ec47a6eed7d56013c206d6b0da5d97fc8cb9",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            15207,
+            15743,
+            15638,
+            15489
+          ],
+          "fallos": [
+            9473,
+            9479,
+            9465,
+            9506
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            15207,
+            15743,
+            15638,
+            15489
+          ],
+          "fallos": [
+            9473,
+            9479,
+            9465,
+            9506
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            15207,
+            15743,
+            15638,
+            15489
+          ],
+          "fallos": [
+            9473,
+            9479,
+            9465,
+            9506
+          ]
+        }
+      }
+    },
+    "E2_4_-": {
+      "experiment": "E2",
+      "level": 4,
+      "seed": null,
+      "processors": 4,
+      "shared": 0,
+      "sha256": "afbdcb231bd6bae480c0e88806122c1ed2007c06aa54f73faf8c68c7aff642fb",
+      "accesos": 4000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        }
+      }
+    },
+    "E2_16_-": {
+      "experiment": "E2",
+      "level": 16,
+      "seed": null,
+      "processors": 4,
+      "shared": 0,
+      "sha256": "18caf1a8b057654032b6b108f7a604b89892190125bc5d2f3556cceea40491a5",
+      "accesos": 4000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "fallos": [
+            1000,
+            1000,
+            1000,
+            1000
+          ]
+        }
+      }
+    },
+    "E2_32_-": {
+      "experiment": "E2",
+      "level": 32,
+      "seed": null,
+      "processors": 4,
+      "shared": 0,
+      "sha256": "fd9ca1f63efcb30931049210bcbebd82e4aeb4e9e4ba74d36994028f16c975bf",
+      "accesos": 4000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "E2_64_-": {
+      "experiment": "E2",
+      "level": 64,
+      "seed": null,
+      "processors": 4,
+      "shared": 0,
+      "sha256": "24ecdbd365ea49edf237fbdd561f1229ee5e3f2f253790922593738892093f6d",
+      "accesos": 4000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            999,
+            999,
+            999,
+            999
+          ],
+          "fallos": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "E3_2_11": {
+      "experiment": "E3",
+      "level": 2,
+      "seed": 11,
+      "processors": 2,
+      "shared": 0.2,
+      "sha256": "39a10876262d8e7285ee297f8fcef1dbf57f59672c15f44d8c2a9bb42d9a202f",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            47293,
+            48029
+          ],
+          "fallos": [
+            2385,
+            2293
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            47293,
+            48029
+          ],
+          "fallos": [
+            2385,
+            2293
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            47293,
+            48029
+          ],
+          "fallos": [
+            2385,
+            2293
+          ]
+        }
+      }
+    },
+    "E3_2_22": {
+      "experiment": "E3",
+      "level": 2,
+      "seed": 22,
+      "processors": 2,
+      "shared": 0.2,
+      "sha256": "d8d8040c0e11cedfccba0756963168755c0962e745c2b079f02fcb91113cf793",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            47771,
+            47652
+          ],
+          "fallos": [
+            2252,
+            2325
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            47771,
+            47652
+          ],
+          "fallos": [
+            2252,
+            2325
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            47771,
+            47652
+          ],
+          "fallos": [
+            2252,
+            2325
+          ]
+        }
+      }
+    },
+    "E3_2_33": {
+      "experiment": "E3",
+      "level": 2,
+      "seed": 33,
+      "processors": 2,
+      "shared": 0.2,
+      "sha256": "3a9d34773923421d5556656c3de31365477d82ea8b7e26800312b23b72f83b1e",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            47965,
+            47419
+          ],
+          "fallos": [
+            2248,
+            2368
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            47965,
+            47419
+          ],
+          "fallos": [
+            2248,
+            2368
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            47965,
+            47419
+          ],
+          "fallos": [
+            2248,
+            2368
+          ]
+        }
+      }
+    },
+    "E3_2_44": {
+      "experiment": "E3",
+      "level": 2,
+      "seed": 44,
+      "processors": 2,
+      "shared": 0.2,
+      "sha256": "b83e819b4de8c3f57f8c1dacc8c81a64dcef750957ba4fbc608e1084c4b95790",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            47780,
+            47586
+          ],
+          "fallos": [
+            2293,
+            2341
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            47780,
+            47586
+          ],
+          "fallos": [
+            2293,
+            2341
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            47780,
+            47586
+          ],
+          "fallos": [
+            2293,
+            2341
+          ]
+        }
+      }
+    },
+    "E3_2_55": {
+      "experiment": "E3",
+      "level": 2,
+      "seed": 55,
+      "processors": 2,
+      "shared": 0.2,
+      "sha256": "3a27fac7db65d1b3011c3199b2bd7bdc0ad6a06c135205295865b79a736a1ee0",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            47610,
+            47772
+          ],
+          "fallos": [
+            2292,
+            2326
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            47610,
+            47772
+          ],
+          "fallos": [
+            2292,
+            2326
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            47610,
+            47772
+          ],
+          "fallos": [
+            2292,
+            2326
+          ]
+        }
+      }
+    },
+    "E3_4_11": {
+      "experiment": "E3",
+      "level": 4,
+      "seed": 11,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "bf183e5f19c0412bcddc8aa7540a955d8c185ca0fd04e68607859eb8524f33b6",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22210,
+            22671,
+            22716,
+            22797
+          ],
+          "fallos": [
+            2395,
+            2402,
+            2389,
+            2420
+          ]
+        }
+      }
+    },
+    "E3_4_22": {
+      "experiment": "E3",
+      "level": 4,
+      "seed": 22,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "0cd845b2f0b7bf8702372a551ca8191f2e4bad7a8afa94e85e91817f1aa7d03a",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22772,
+            22556,
+            22687,
+            22587
+          ],
+          "fallos": [
+            2312,
+            2383,
+            2344,
+            2359
+          ]
+        }
+      }
+    },
+    "E3_4_33": {
+      "experiment": "E3",
+      "level": 4,
+      "seed": 33,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "0969ae9b961b9181223f8f128e2f58061fcba83a1834c4352316766c2b451842",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22519,
+            22921,
+            22611,
+            22384
+          ],
+          "fallos": [
+            2389,
+            2384,
+            2393,
+            2399
+          ]
+        }
+      }
+    },
+    "E3_4_44": {
+      "experiment": "E3",
+      "level": 4,
+      "seed": 44,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "2b4d24d234d178814f64e1a0ded513a7c7eaef37f83b5fd898f3dc703b964c70",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22614,
+            22756,
+            22700,
+            22440
+          ],
+          "fallos": [
+            2355,
+            2348,
+            2407,
+            2380
+          ]
+        }
+      }
+    },
+    "E3_4_55": {
+      "experiment": "E3",
+      "level": 4,
+      "seed": 55,
+      "processors": 4,
+      "shared": 0.2,
+      "sha256": "f063e5f1d75cbeab524ac505dee126e8b9f910456c68ee2bd8e6aa8460982835",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            22295,
+            22857,
+            22736,
+            22603
+          ],
+          "fallos": [
+            2385,
+            2365,
+            2367,
+            2392
+          ]
+        }
+      }
+    },
+    "E3_8_11": {
+      "experiment": "E3",
+      "level": 8,
+      "seed": 11,
+      "processors": 8,
+      "shared": 0.2,
+      "sha256": "52262ae560c344430a8956b9e3ba551257a30ce12ce5058613f7b89e3ce20887",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            10539,
+            10648,
+            10713,
+            10876,
+            10925,
+            10711,
+            10884,
+            10852
+          ],
+          "fallos": [
+            1712,
+            1706,
+            1762,
+            1722,
+            1677,
+            1792,
+            1746,
+            1735
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            10539,
+            10648,
+            10713,
+            10876,
+            10925,
+            10711,
+            10884,
+            10852
+          ],
+          "fallos": [
+            1712,
+            1706,
+            1762,
+            1722,
+            1677,
+            1792,
+            1746,
+            1735
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            10539,
+            10648,
+            10713,
+            10876,
+            10925,
+            10711,
+            10884,
+            10852
+          ],
+          "fallos": [
+            1712,
+            1706,
+            1762,
+            1722,
+            1677,
+            1792,
+            1746,
+            1735
+          ]
+        }
+      }
+    },
+    "E3_8_22": {
+      "experiment": "E3",
+      "level": 8,
+      "seed": 22,
+      "processors": 8,
+      "shared": 0.2,
+      "sha256": "9c986a881a4b84bae14dbce6c78c4a3d74e24a4e911f130bc383436e3583d412",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            10804,
+            10921,
+            10619,
+            10863,
+            10825,
+            10895,
+            10701,
+            10831
+          ],
+          "fallos": [
+            1675,
+            1684,
+            1728,
+            1729,
+            1663,
+            1648,
+            1707,
+            1707
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            10804,
+            10921,
+            10619,
+            10863,
+            10825,
+            10895,
+            10701,
+            10831
+          ],
+          "fallos": [
+            1675,
+            1684,
+            1728,
+            1729,
+            1663,
+            1648,
+            1707,
+            1707
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            10804,
+            10921,
+            10619,
+            10863,
+            10825,
+            10895,
+            10701,
+            10831
+          ],
+          "fallos": [
+            1675,
+            1684,
+            1728,
+            1729,
+            1663,
+            1648,
+            1707,
+            1707
+          ]
+        }
+      }
+    },
+    "E3_8_33": {
+      "experiment": "E3",
+      "level": 8,
+      "seed": 33,
+      "processors": 8,
+      "shared": 0.2,
+      "sha256": "4a97b915bb5b339f9ea195520ce7afd2f0e37ca57e328b176bdb821233935911",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            10889,
+            10552,
+            10957,
+            10914,
+            10772,
+            10792,
+            10766,
+            10655
+          ],
+          "fallos": [
+            1729,
+            1738,
+            1705,
+            1729,
+            1705,
+            1735,
+            1663,
+            1699
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            10889,
+            10552,
+            10957,
+            10914,
+            10772,
+            10792,
+            10766,
+            10655
+          ],
+          "fallos": [
+            1729,
+            1738,
+            1705,
+            1729,
+            1705,
+            1735,
+            1663,
+            1699
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            10889,
+            10552,
+            10957,
+            10914,
+            10772,
+            10792,
+            10766,
+            10655
+          ],
+          "fallos": [
+            1729,
+            1738,
+            1705,
+            1729,
+            1705,
+            1735,
+            1663,
+            1699
+          ]
+        }
+      }
+    },
+    "E3_8_44": {
+      "experiment": "E3",
+      "level": 8,
+      "seed": 44,
+      "processors": 8,
+      "shared": 0.2,
+      "sha256": "320e4f9b91ee5f6c80fe2e0716031998adf64a83604afe113432549130c63681",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            10809,
+            10729,
+            10870,
+            10810,
+            10874,
+            10725,
+            10569,
+            10844
+          ],
+          "fallos": [
+            1730,
+            1701,
+            1714,
+            1710,
+            1772,
+            1736,
+            1703,
+            1704
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            10809,
+            10729,
+            10870,
+            10810,
+            10874,
+            10725,
+            10569,
+            10844
+          ],
+          "fallos": [
+            1730,
+            1701,
+            1714,
+            1710,
+            1772,
+            1736,
+            1703,
+            1704
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            10809,
+            10729,
+            10870,
+            10810,
+            10874,
+            10725,
+            10569,
+            10844
+          ],
+          "fallos": [
+            1730,
+            1701,
+            1714,
+            1710,
+            1772,
+            1736,
+            1703,
+            1704
+          ]
+        }
+      }
+    },
+    "E3_8_55": {
+      "experiment": "E3",
+      "level": 8,
+      "seed": 55,
+      "processors": 8,
+      "shared": 0.2,
+      "sha256": "92c6120347037885e68fc9595d674365fa34bafcfd95d4591fbf55152ca7e18d",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            10579,
+            10744,
+            10898,
+            10867,
+            10896,
+            10763,
+            10852,
+            10701
+          ],
+          "fallos": [
+            1680,
+            1677,
+            1705,
+            1752,
+            1715,
+            1729,
+            1736,
+            1706
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            10579,
+            10744,
+            10898,
+            10867,
+            10896,
+            10763,
+            10852,
+            10701
+          ],
+          "fallos": [
+            1680,
+            1677,
+            1705,
+            1752,
+            1715,
+            1729,
+            1736,
+            1706
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            10579,
+            10744,
+            10898,
+            10867,
+            10896,
+            10763,
+            10852,
+            10701
+          ],
+          "fallos": [
+            1680,
+            1677,
+            1705,
+            1752,
+            1715,
+            1729,
+            1736,
+            1706
+          ]
+        }
+      }
+    },
+    "E3_16_11": {
+      "experiment": "E3",
+      "level": 16,
+      "seed": 11,
+      "processors": 16,
+      "shared": 0.2,
+      "sha256": "a623426c51214778bd5960b47ea18340a851aad0a1ba98b30464be1185802a48",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            5028,
+            5155,
+            5142,
+            5121,
+            5165,
+            5173,
+            5260,
+            5222,
+            5291,
+            5259,
+            5214,
+            5072,
+            5263,
+            5228,
+            5287,
+            5158
+          ],
+          "fallos": [
+            1046,
+            1022,
+            1027,
+            1064,
+            1058,
+            1079,
+            1038,
+            1078,
+            1068,
+            984,
+            1130,
+            1087,
+            1075,
+            1064,
+            1061,
+            1081
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            5028,
+            5155,
+            5142,
+            5121,
+            5165,
+            5173,
+            5260,
+            5222,
+            5291,
+            5259,
+            5214,
+            5072,
+            5263,
+            5228,
+            5287,
+            5158
+          ],
+          "fallos": [
+            1046,
+            1022,
+            1027,
+            1064,
+            1058,
+            1079,
+            1038,
+            1078,
+            1068,
+            984,
+            1130,
+            1087,
+            1075,
+            1064,
+            1061,
+            1081
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            5028,
+            5155,
+            5142,
+            5121,
+            5165,
+            5173,
+            5260,
+            5222,
+            5291,
+            5259,
+            5214,
+            5072,
+            5263,
+            5228,
+            5287,
+            5158
+          ],
+          "fallos": [
+            1046,
+            1022,
+            1027,
+            1064,
+            1058,
+            1079,
+            1038,
+            1078,
+            1068,
+            984,
+            1130,
+            1087,
+            1075,
+            1064,
+            1061,
+            1081
+          ]
+        }
+      }
+    },
+    "E3_16_22": {
+      "experiment": "E3",
+      "level": 16,
+      "seed": 22,
+      "processors": 16,
+      "shared": 0.2,
+      "sha256": "6b992da897fd3fc9e51b74d537d244ca8440d6d02299dd17a30e8372fa4bb145",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            5163,
+            5257,
+            5348,
+            5193,
+            5090,
+            5145,
+            5266,
+            5233,
+            5283,
+            5163,
+            5228,
+            5318,
+            5148,
+            5195,
+            5160,
+            5280
+          ],
+          "fallos": [
+            1036,
+            1023,
+            1048,
+            1016,
+            1031,
+            1081,
+            1081,
+            1012,
+            1031,
+            1011,
+            1020,
+            977,
+            1017,
+            1048,
+            1064,
+            1034
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            5163,
+            5257,
+            5348,
+            5193,
+            5090,
+            5145,
+            5266,
+            5233,
+            5283,
+            5163,
+            5228,
+            5318,
+            5148,
+            5195,
+            5160,
+            5280
+          ],
+          "fallos": [
+            1036,
+            1023,
+            1048,
+            1016,
+            1031,
+            1081,
+            1081,
+            1012,
+            1031,
+            1011,
+            1020,
+            977,
+            1017,
+            1048,
+            1064,
+            1034
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            5163,
+            5257,
+            5348,
+            5193,
+            5090,
+            5145,
+            5266,
+            5233,
+            5283,
+            5163,
+            5228,
+            5318,
+            5148,
+            5195,
+            5160,
+            5280
+          ],
+          "fallos": [
+            1036,
+            1023,
+            1048,
+            1016,
+            1031,
+            1081,
+            1081,
+            1012,
+            1031,
+            1011,
+            1020,
+            977,
+            1017,
+            1048,
+            1064,
+            1034
+          ]
+        }
+      }
+    },
+    "E3_16_33": {
+      "experiment": "E3",
+      "level": 16,
+      "seed": 33,
+      "processors": 16,
+      "shared": 0.2,
+      "sha256": "854e49d1db7918b513cf4fe1882708e2e946e240de38fe92134aba390d756523",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            5282,
+            5212,
+            5039,
+            5090,
+            5352,
+            5193,
+            5225,
+            5337,
+            5217,
+            5172,
+            5242,
+            5173,
+            5114,
+            5268,
+            5122,
+            5163
+          ],
+          "fallos": [
+            1073,
+            1051,
+            1080,
+            1081,
+            1072,
+            1045,
+            1036,
+            1045,
+            1053,
+            1035,
+            1021,
+            1091,
+            1046,
+            1001,
+            1062,
+            1007
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            5282,
+            5212,
+            5039,
+            5090,
+            5352,
+            5193,
+            5225,
+            5337,
+            5217,
+            5172,
+            5242,
+            5173,
+            5114,
+            5268,
+            5122,
+            5163
+          ],
+          "fallos": [
+            1073,
+            1051,
+            1080,
+            1081,
+            1072,
+            1045,
+            1036,
+            1045,
+            1053,
+            1035,
+            1021,
+            1091,
+            1046,
+            1001,
+            1062,
+            1007
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            5282,
+            5212,
+            5039,
+            5090,
+            5352,
+            5193,
+            5225,
+            5337,
+            5217,
+            5172,
+            5242,
+            5173,
+            5114,
+            5268,
+            5122,
+            5163
+          ],
+          "fallos": [
+            1073,
+            1051,
+            1080,
+            1081,
+            1072,
+            1045,
+            1036,
+            1045,
+            1053,
+            1035,
+            1021,
+            1091,
+            1046,
+            1001,
+            1062,
+            1007
+          ]
+        }
+      }
+    },
+    "E3_16_44": {
+      "experiment": "E3",
+      "level": 16,
+      "seed": 44,
+      "processors": 16,
+      "shared": 0.2,
+      "sha256": "50e801bd8ee4a60a14e489a0345cc0bdd3234cf35b6eb1bf106456c8eb1405b2",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            5179,
+            5255,
+            5136,
+            5233,
+            5158,
+            5329,
+            5258,
+            5169,
+            5175,
+            5279,
+            5198,
+            5174,
+            5041,
+            5178,
+            5298,
+            5143
+          ],
+          "fallos": [
+            1039,
+            1066,
+            1032,
+            1029,
+            1049,
+            1048,
+            1055,
+            1038,
+            1070,
+            1122,
+            1047,
+            1042,
+            1016,
+            1037,
+            1044,
+            1063
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            5179,
+            5255,
+            5136,
+            5233,
+            5158,
+            5329,
+            5258,
+            5169,
+            5175,
+            5279,
+            5198,
+            5174,
+            5041,
+            5178,
+            5298,
+            5143
+          ],
+          "fallos": [
+            1039,
+            1066,
+            1032,
+            1029,
+            1049,
+            1048,
+            1055,
+            1038,
+            1070,
+            1122,
+            1047,
+            1042,
+            1016,
+            1037,
+            1044,
+            1063
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            5179,
+            5255,
+            5136,
+            5233,
+            5158,
+            5329,
+            5258,
+            5169,
+            5175,
+            5279,
+            5198,
+            5174,
+            5041,
+            5178,
+            5298,
+            5143
+          ],
+          "fallos": [
+            1039,
+            1066,
+            1032,
+            1029,
+            1049,
+            1048,
+            1055,
+            1038,
+            1070,
+            1122,
+            1047,
+            1042,
+            1016,
+            1037,
+            1044,
+            1063
+          ]
+        }
+      }
+    },
+    "E3_16_55": {
+      "experiment": "E3",
+      "level": 16,
+      "seed": 55,
+      "processors": 16,
+      "shared": 0.2,
+      "sha256": "5bb8e2377f96d427eca24ed94a478085ca3437b0131ffdca7dd852c16aa26b30",
+      "accesos": 100000,
+      "por_procesador": {
+        "MSI": {
+          "aciertos": [
+            5110,
+            5086,
+            5235,
+            5133,
+            5247,
+            5259,
+            5141,
+            5333,
+            5220,
+            5308,
+            5234,
+            5124,
+            5134,
+            5337,
+            5181,
+            5168
+          ],
+          "fallos": [
+            1016,
+            1047,
+            1026,
+            1027,
+            1050,
+            1047,
+            1036,
+            1109,
+            1060,
+            1023,
+            1061,
+            1073,
+            1040,
+            1077,
+            1003,
+            1055
+          ]
+        },
+        "MESI": {
+          "aciertos": [
+            5110,
+            5086,
+            5235,
+            5133,
+            5247,
+            5259,
+            5141,
+            5333,
+            5220,
+            5308,
+            5234,
+            5124,
+            5134,
+            5337,
+            5181,
+            5168
+          ],
+          "fallos": [
+            1016,
+            1047,
+            1026,
+            1027,
+            1050,
+            1047,
+            1036,
+            1109,
+            1060,
+            1023,
+            1061,
+            1073,
+            1040,
+            1077,
+            1003,
+            1055
+          ]
+        },
+        "MOESI": {
+          "aciertos": [
+            5110,
+            5086,
+            5235,
+            5133,
+            5247,
+            5259,
+            5141,
+            5333,
+            5220,
+            5308,
+            5234,
+            5124,
+            5134,
+            5337,
+            5181,
+            5168
+          ],
+          "fallos": [
+            1016,
+            1047,
+            1026,
+            1027,
+            1050,
+            1047,
+            1036,
+            1109,
+            1060,
+            1023,
+            1061,
+            1073,
+            1040,
+            1077,
+            1003,
+            1055
+          ]
+        }
+      }
+    }
+  },
+  "ejecuciones": 132
+}

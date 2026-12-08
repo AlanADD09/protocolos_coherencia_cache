@@ -1,0 +1,9 @@
+# T3b: palabras de bloques distintos
+P0 W 0x0100 1
+P1 W 0x0120 2
+P0 W 0x0100 3
+P1 W 0x0120 4
+P0 W 0x0100 5
+P1 W 0x0120 6
+P0 W 0x0100 7
+P1 W 0x0120 8

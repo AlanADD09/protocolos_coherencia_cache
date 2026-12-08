@@ -1,0 +1,9 @@
+# T3a: palabras distintas del mismo bloque
+P0 W 0x0100 1
+P1 W 0x0104 2
+P0 W 0x0100 3
+P1 W 0x0104 4
+P0 W 0x0100 5
+P1 W 0x0104 6
+P0 W 0x0100 7
+P1 W 0x0104 8
